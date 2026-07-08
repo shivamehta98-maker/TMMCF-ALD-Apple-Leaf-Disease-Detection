@@ -1,0 +1,45 @@
+seed: 42
+image_root: datasets/apple_leaf
+metadata: data/metadata.csv
+output_dir: outputs/tmmcf_ald_run
+
+model:
+  visual_backbone: swin_t       # options: swin_t, tiny_cnn
+  image_size: 224
+  num_classes: 4
+  severity_classes: 3
+  env_features: 7
+  env_days: 14
+  gru_hidden: 128
+  mediator_dim: 5
+  moderator_dim: 7
+  moderator_hidden: 64
+  dropout: 0.3
+  pretrained: false
+
+training:
+  epochs: 100
+  batch_size: 32
+  learning_rate: 0.0001
+  weight_decay: 0.05
+  optimizer: AdamW
+  scheduler: cosine
+  num_workers: 4
+  mixed_precision: true
+  folds: 5
+  fold: all
+  patience: 20
+  class_loss_weight: 1.0
+  severity_loss_weight: 0.6
+  mediator_loss_weight: 0.1
+  causal_loss_weight: 0.05
+
+augmentation:
+  horizontal_flip: true
+  vertical_flip: true
+  rotation_degrees: 25
+  color_jitter: true
+
+evaluation:
+  temperature_scaling: true
+  save_plots: true

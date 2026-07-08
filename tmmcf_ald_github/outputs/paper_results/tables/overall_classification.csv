@@ -1,0 +1,10 @@
+Metric,Value
+Accuracy,98.61%
+Macro Precision,98.61%
+Macro Recall,98.60%
+Macro F1-Score,98.60%
+Weighted F1-Score,98.61%
+ROC-AUC,99.62%
+Matthews Correlation Coefficient,0.981
+Cohen's Kappa,0.981
+Error Rate,1.39%

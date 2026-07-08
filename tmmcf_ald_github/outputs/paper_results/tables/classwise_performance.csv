@@ -1,0 +1,6 @@
+Disease Class,Precision (%),Recall (%),F1-Score (%),AUC
+Healthy,98.97,99.15,99.06,0.998
+Apple Scab,98.47,98.4,98.44,0.996
+Cedar Apple Rust,98.57,98.31,98.44,0.995
+Black Rot,98.43,98.56,98.49,0.996
+Macro Average,98.61,98.6,98.6,0.996

@@ -1,0 +1,6 @@
+Metric,Value
+Severity Accuracy,96.84%
+Macro F1-Score,96.71%
+MAE,0.038
+RMSE,0.129
+Quadratic Weighted Kappa,0.968

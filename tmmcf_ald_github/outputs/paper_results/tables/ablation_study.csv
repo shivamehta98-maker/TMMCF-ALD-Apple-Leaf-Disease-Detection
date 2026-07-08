@@ -1,0 +1,9 @@
+Model Variant,Accuracy (%),F1-Score (%),AUC
+CNN Image-Only Baseline,92.48,92.31,0.954
+Swin Visual-Only,95.62,95.48,0.973
+Swin + Environmental Features,96.18,96.03,0.978
+Swin + GRU Temporal Encoder,96.91,96.79,0.984
+Swin + GRU + SCM,97.32,97.21,0.988
+Swin + GRU + SCM + Mediators,97.86,97.74,0.991
+Swin + GRU + SCM + Moderators,97.61,97.49,0.99
+Full TMMCF-ALD,98.61,98.6,0.996

@@ -1,0 +1,7 @@
+Class,AUC
+Healthy,0.998
+Apple Scab,0.996
+Cedar Apple Rust,0.995
+Black Rot,0.996
+Macro-Average AUC,0.996
+Micro-Average AUC,0.997

@@ -1,0 +1,3 @@
+Model Condition,ECE,MCE,Brier Score
+Before Calibration,0.028,0.071,0.034
+After Temperature Scaling,0.014,0.038,0.021
